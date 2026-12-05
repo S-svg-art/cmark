@@ -188,3 +188,4 @@ most of the C library's API and its test harness.
 [commonmark.js]: https://github.com/commonmark/commonmark.js
 [american fuzzy lop]: http://lcamtuf.coredump.cx/afl/
 [libFuzzer]: http://llvm.org/docs/LibFuzzer.html
+https://github.com/commonmark/cmark/workflows/CI%20tests/badge.svg
